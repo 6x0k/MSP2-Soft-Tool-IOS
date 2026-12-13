@@ -1,0 +1,9 @@
+Package: com.6x0k.xbspace
+Name: 6x0k Space
+Version: 1.8.88
+Architecture: iphoneos-arm
+Description: Clean community build of 6x0k Space for MovieStarPlanet 2, repackaged as a native iOS (jailbreak) app. Runs the game in a WKWebView and injects the extension scripts.
+Maintainer: 6x0k
+Author: 6x0k
+Section: Applications
+Depends: firmware (>= 14.0)
